@@ -1,0 +1,23 @@
+photoprism_integration.settings:
+  path: '/admin/config/media/photoprism'
+  defaults:
+    _form: '\Drupal\photoprism_integration\Form\PhotoPrismSettingsForm'
+    _title: 'PhotoPrism Integration Settings'
+  requirements:
+    _permission: 'administer site configuration'
+
+photoprism_integration.albums:
+  path: '/admin/config/media/photoprism/albums'
+  defaults:
+    _controller: '\Drupal\photoprism_integration\Controller\PhotoPrismAlbumsController::listAlbums'
+    _title: 'PhotoPrism Albums'
+  requirements:
+    _permission: 'administer site configuration'
+
+photoprism_integration.album:
+  path: '/admin/config/media/photoprism/album/{album_uid}'
+  defaults:
+    _controller: '\Drupal\photoprism_integration\Controller\PhotoPrismAlbumsController::viewAlbum'
+    _title_callback: '\Drupal\photoprism_integration\Controller\PhotoPrismAlbumsController::albumTitle'
+  requirements:
+    _permission: 'administer site configuration'

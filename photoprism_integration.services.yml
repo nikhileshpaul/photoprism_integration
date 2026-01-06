@@ -1,0 +1,4 @@
+services:
+  photoprism_integration.client:
+    class: Drupal\photoprism_integration\Service\PhotoPrismClient
+    arguments: ['@http_client', '@config.factory', '@logger.factory']

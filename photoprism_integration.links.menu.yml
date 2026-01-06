@@ -1,0 +1,10 @@
+photoprism_integration.settings:
+  title: 'PhotoPrism Integration'
+  description: 'Configure connection to PhotoPrism photo management server.'
+  route_name: photoprism_integration.settings
+  parent: system.admin_config_media
+
+photoprism_integration.albums:
+  title: 'Browse PhotoPrism Albums'
+  route_name: photoprism_integration.albums
+  parent: photoprism_integration.settings

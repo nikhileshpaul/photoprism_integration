@@ -1,0 +1,5 @@
+name: 'PhotoPrism Integration'
+type: module
+description: 'Service-oriented integration with PhotoPrism photo management platform'
+package: Media
+core_version_requirement: ^9.4 || ^10 || ^11

@@ -1,0 +1,10 @@
+photoprism_integration.settings:
+  route_name: photoprism_integration.settings
+  title: 'Settings'
+  base_route: photoprism_integration.settings
+
+photoprism_integration.albums:
+  route_name: photoprism_integration.albums
+  title: 'Browse Albums'
+  base_route: photoprism_integration.settings
+  weight: 10
